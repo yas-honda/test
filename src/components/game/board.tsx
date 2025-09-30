@@ -37,10 +37,9 @@ const Board = ({ board, player }: Props) => {
       {displayBoard.map((row: any[], y: number) =>
         row.map((cell, x) => {
             const tetrominoKey = cell[0];
-            const color = TETROMINOS[tetrominoKey]?.color || '0,0,0';
             const isPlayer = cell[1] === 'player';
             const isClear = cell[1] === 'clear';
-            return <Cell key={`${y}-${x}`} color={color} isPlayer={isPlayer} isClear={isClear} />;
+            return <Cell key={`${y}-${x}`} tetrominoKey={tetrominoKey} isPlayer={isPlayer} isClear={isClear} />;
         })
       )}
     </div>

@@ -23,7 +23,7 @@ export const TETROMINOS: Tetrominos = {
       [0, 'I', 0, 0],
       [0, 'I', 0, 0],
     ],
-    color: '80, 61%, 50%',
+    color: '0, 255, 255', // Cyan
   },
   J: {
     shape: [
@@ -31,7 +31,7 @@ export const TETROMINOS: Tetrominos = {
       [0, 'J', 0],
       ['J', 'J', 0],
     ],
-    color: '240, 50%, 65%',
+    color: '0, 0, 255', // Blue
   },
   L: {
     shape: [
@@ -39,14 +39,14 @@ export const TETROMINOS: Tetrominos = {
       [0, 'L', 0],
       [0, 'L', 'L'],
     ],
-    color: '25, 95%, 55%',
+    color: '255, 165, 0', // Orange
   },
   O: {
     shape: [
       ['O', 'O'],
       ['O', 'O'],
     ],
-    color: '45, 100%, 51%',
+    color: '255, 255, 0', // Yellow
   },
   S: {
     shape: [
@@ -54,7 +54,7 @@ export const TETROMINOS: Tetrominos = {
       ['S', 'S', 0],
       [0, 0, 0],
     ],
-    color: '130, 60%, 55%',
+    color: '0, 255, 0', // Green
   },
   T: {
     shape: [
@@ -62,7 +62,7 @@ export const TETROMINOS: Tetrominos = {
       ['T', 'T', 'T'],
       [0, 'T', 0],
     ],
-    color: '280, 80%, 60%',
+    color: '128, 0, 128', // Purple
   },
   Z: {
     shape: [
@@ -70,7 +70,7 @@ export const TETROMINOS: Tetrominos = {
       [0, 'Z', 'Z'],
       [0, 0, 0],
     ],
-    color: '0, 70%, 60%',
+    color: '255, 0, 0', // Red
   },
 };
 
